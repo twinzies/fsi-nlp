@@ -15,6 +15,8 @@ Results include silhouette scores, LDA log-perplexity, 3D t-SNE visualizations,
 and LDA topic word clouds. Although the input CSVs contain labels, the current
 pipeline does not use them for training or evaluation.
 
+Note: All .py files and code in this repository was human authored - Copilot was used exclusively to produce this readme.
+
 ## Repository layout
 
 ```text
